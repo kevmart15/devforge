@@ -2,6 +2,10 @@
 
 A developer CLI tool that scaffolds project structures in seconds. Stop copy-pasting boilerplate -- let DevForge handle it.
 
+## Preview
+
+![DevForge CLI](assets/screenshot-cli.png)
+
 ## Installation
 
 ```bash
